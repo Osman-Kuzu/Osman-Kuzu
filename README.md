@@ -1,53 +1,65 @@
 <h1 align="center">Osman K.</h1>
 <p align="center">
-  Small local tools for AI agents.<br>
-  The model should not reread the whole chat, or see your secrets.<br>
-  Mersin, Turkey
+  Mersin, Turkey<br>
+  Prompt engineering, red team, and small Python tools an agent can call.<br>
+  Currently building an AI model.
 </p>
 
 <p align="center">
   <a href="https://github.com/Osman-Kuzu?tab=repositories">repositories</a>
-  ·
-  open to security and backend roles
 </p>
 
 ---
 
-I build programs an agent can call. One product is one repository.
-A day of work is one commit, and that commit updates the README with the command and the output.
+Open to security and backend work. GitHub is the portfolio. Discord is on the profile.
 
-The machine these are for is an old laptop. No model weights, no Docker, no GPU.
-If a tool needs a database the size of the chat it replaced, it failed.
+## What is public right now
 
-## This month
+Nineteen single-file Python functions. Each repo is one function, the standard library, a `unittest` file, and a short roadmap of what is not built yet. No package index, no dependencies, no model weights.
 
-Six tools. Each one stands alone. Nothing is linked here until it runs in one command.
+They are reference implementations, not libraries. If you need the formula and the edge case in one screen, start here.
 
-| | Tool | Problem it solves | For |
-| --- | --- | --- | --- |
-| 01 | **lobe** | The agent rereads the whole chat every turn. Give it one small memory page instead. | Anyone running an agent |
-| 02 | **ward** | Tool output and web pages can carry instructions. Check the text before the model sees it. | Agent builders |
-| 03 | **hush** | Secrets leak into prompts, logs, and commits. Redact them first. | Every developer |
-| 04 | **leash** | An agent wants to run a shell command. Decide what is allowed before it runs. | People who let agents touch a machine |
-| 05 | **atlas** | The agent opens every file. Hand it a one-page map of the repo. | Coding agents |
-| 06 | **rift** | A saved email is pushing you to click. Explain it before you do. | Anyone with an inbox |
+| Repo | Function |
+| --- | --- |
+| [stabmax](https://github.com/Osman-Kuzu/stabmax) | Softmax, max subtracted before the exp |
+| [logsumexp](https://github.com/Osman-Kuzu/logsumexp) | `log(sum(exp(x)))` without overflow |
+| [shannon](https://github.com/Osman-Kuzu/shannon) | Shannon entropy in bits |
+| [kldiv](https://github.com/Osman-Kuzu/kldiv) | KL(p \|\| q) in nats |
+| [cosine](https://github.com/Osman-Kuzu/cosine) | Cosine similarity |
+| [zscore](https://github.com/Osman-Kuzu/zscore) | Z-score, population sd |
+| [pearson](https://github.com/Osman-Kuzu/pearson) | Pearson correlation, population form |
+| [ols1](https://github.com/Osman-Kuzu/ols1) | Ordinary least squares, one variable |
+| [gini](https://github.com/Osman-Kuzu/gini) | Gini impurity of class counts |
+| [newtonsqrt](https://github.com/Osman-Kuzu/newtonsqrt) | Square root by Newton |
+| [horner](https://github.com/Osman-Kuzu/horner) | Horner polynomial evaluation |
+| [lerp](https://github.com/Osman-Kuzu/lerp) | Linear interpolation on [0, 1] |
+| [conv1d](https://github.com/Osman-Kuzu/conv1d) | 1D convolution, valid mode |
+| [gramschmidt](https://github.com/Osman-Kuzu/gramschmidt) | Orthonormal basis, errors on a dependent vector |
+| [extgcd](https://github.com/Osman-Kuzu/extgcd) | Extended gcd, Bézout coefficients |
+| [modpow](https://github.com/Osman-Kuzu/modpow) | Modular exponentiation by squaring |
+| [ema](https://github.com/Osman-Kuzu/ema) | Exponential moving average |
+| [affineq](https://github.com/Osman-Kuzu/affineq) | Unsigned affine quantization, 0..255 |
+| [symq](https://github.com/Osman-Kuzu/symq) | Symmetric int8 quantization, skips -128 |
 
-## Shipped
+Run any of them with `python <name>.py`. The README shows the printout.
 
-Nothing yet.
+## Not shipped yet
 
-When a tool ships, it replaces its row above with a link, and it gets one line here: what it does, the install command, and the disk it uses.
+These are the agent tools I want next. None of them have a repository.
 
-## What a repository from me contains
+| Name | Job |
+| --- | --- |
+| lobe | One memory page for an agent, instead of resending the whole chat |
+| ward | Check tool output and web pages for instructions before the model reads them |
+| hush | Redact secrets before they land in a prompt, a log, or a commit |
+| leash | Decide which shell commands an agent is allowed to run |
+| atlas | A one-page map of a repo, so the agent does not open every file |
+| rift | Read a saved email and say what the link is asking you to do |
 
-- A README whose first line is the pain, not the technology.
-- An install that is one command, and an example with real output.
-- Zero dependencies unless the README explains why.
-- Tests made of small fake files. No datasets, no model weights.
-- A clear limit: what it will not catch.
+A tool gets a row in the table above when it runs in one command. Until then it stays here.
 
-Scanners read **your** files. I don't publish exploits, and I don't scan other people's machines.
+## How a repo from me is laid out
 
-## Contact
+The first line of the README is the problem. Install is one command. The example is output from a run, not a description of a run. Dependencies stay at zero unless the README says why. Tests use small inputs. The roadmap says what is missing.
 
-GitHub is the portfolio. Discord is linked on the profile.
+I do not publish exploits, and these tools do not scan other people's machines.
