@@ -13,9 +13,22 @@
 
 Open to security and backend work. GitHub is the portfolio. Discord is on the profile.
 
-## What is public right now
+## Tools
 
-Nineteen single-file Python functions. Each repo is one function, the standard library, a `unittest` file, and a short roadmap of what is not built yet. No package index, no dependencies, no model weights.
+Six single-file Python tools. Standard library only. Each one runs in one command, and the README shows the printout from a real run.
+
+| Repo | Job |
+| --- | --- |
+| [hush](https://github.com/Osman-Kuzu/hush) | Redact secrets before they land in a prompt, a log, or a commit |
+| [leash](https://github.com/Osman-Kuzu/leash) | Allow or deny a shell command. It does not run the command |
+| [ward](https://github.com/Osman-Kuzu/ward) | Flag instructions hidden in tool output or a saved page |
+| [atlas](https://github.com/Osman-Kuzu/atlas) | One page of a repo: path and line count, so the agent does not open every file |
+| [lobe](https://github.com/Osman-Kuzu/lobe) | One memory page and the last five lines, instead of resending the whole chat |
+| [rift](https://github.com/Osman-Kuzu/rift) | Read a saved email and name the host and the ask. It does not open the link |
+
+## Functions
+
+Nineteen single-file Python functions. Each repo is one function, a `unittest` file, and a short roadmap of what is not built yet. No package index, no dependencies, no model weights.
 
 They are reference implementations, not libraries. If you need the formula and the edge case in one screen, start here.
 
@@ -42,21 +55,6 @@ They are reference implementations, not libraries. If you need the formula and t
 | [symq](https://github.com/Osman-Kuzu/symq) | Symmetric int8 quantization, skips -128 |
 
 Run any of them with `python <name>.py`. The README shows the printout.
-
-## Not shipped yet
-
-These are the agent tools I want next. None of them have a repository.
-
-| Name | Job |
-| --- | --- |
-| lobe | One memory page for an agent, instead of resending the whole chat |
-| ward | Check tool output and web pages for instructions before the model reads them |
-| hush | Redact secrets before they land in a prompt, a log, or a commit |
-| leash | Decide which shell commands an agent is allowed to run |
-| atlas | A one-page map of a repo, so the agent does not open every file |
-| rift | Read a saved email and say what the link is asking you to do |
-
-A tool gets a row in the table above when it runs in one command. Until then it stays here.
 
 ## How a repo from me is laid out
 
