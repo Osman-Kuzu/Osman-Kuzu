@@ -28,7 +28,7 @@ Six single-file Python tools. Standard library only. Each one runs in one comman
 
 ## Functions
 
-Nineteen single-file Python functions. Each repo is one function, a `unittest` file, and a short roadmap of what is not built yet. No package index, no dependencies, no model weights.
+Nineteen single-file Python modules. Each one is a short function, the next function from its roadmap, a `unittest` file, and a note of what is still missing. No package index, no dependencies, no model weights.
 
 They are reference implementations, not libraries. If you need the formula and the edge case in one screen, start here.
 
@@ -54,7 +54,7 @@ They are reference implementations, not libraries. If you need the formula and t
 | [affineq](https://github.com/Osman-Kuzu/affineq) | Unsigned affine quantization, 0..255 |
 | [symq](https://github.com/Osman-Kuzu/symq) | Symmetric int8 quantization, skips -128 |
 
-Run any of them with `python <name>.py`. The README shows the printout.
+Pass numbers as arguments, for example `python symq.py -127 0 127`. With no arguments, the file prints the example in its README.
 
 ## How a repo from me is laid out
 
