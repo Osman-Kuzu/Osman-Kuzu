@@ -59,5 +59,3 @@ Pass numbers as arguments, for example `python symq.py -127 0 127`. With no argu
 ## How a repo from me is laid out
 
 The first line of the README is the problem. Install is one command. The example is output from a run, not a description of a run. Dependencies stay at zero unless the README says why. Tests use small inputs. The roadmap says what is missing.
-
-I do not publish exploits, and these tools do not scan other people's machines.
